@@ -13,13 +13,16 @@ from alerce.core import Alerce
 client = Alerce()
 from lmfit import Model
 
+from pathlib import Path
+
 # --- Extrapolation controls (right side only) ---
 EXTRAP_STEP_DAYS = 5.0       # grow the prediction window in 5-day steps
 EXTRAP_MAX_DAYS_RIGHT = 30.0 # never extrapolate more than this many days
 EXTRAP_SIGMA_MULT = 2.0      # accept extrapolated peak only if its GP σ <= 2× tail σ
 
 # NEW MEAN TEMPLATE THINGY
-_ibn = np.load("ibn_mean_r.npz")
+MODEL_DIR = Path(__file__).resolve().parent / "models"
+_ibn = np.load(MODEL_DIR / "ibn_mean_r.npz")
 IBN_GRID = _ibn["grid"]
 IBN_MEAN = _ibn["mean_curve"]
 
