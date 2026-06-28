@@ -1,0 +1,32 @@
+Metadata-Version: 2.4
+Name: sne-ibn-classifier
+Version: 0.1.0
+Summary: SNe Ibn photometric classifier package.
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: numpy
+Requires-Dist: pandas
+Requires-Dist: scipy
+Requires-Dist: scikit-learn
+Requires-Dist: lightgbm
+Requires-Dist: joblib
+Requires-Dist: astropy
+Requires-Dist: matplotlib
+Requires-Dist: lmfit
+Requires-Dist: george
+Requires-Dist: alerce
+Requires-Dist: extinction
+Requires-Dist: tqdm
+
+# SNe Ibn Classifier
+
+Python package for classifying Type Ibn supernova candidates from extracted light-curve features.
+
+This repository currently supports classification from pre-extracted Gaussian-process light-curve features. Future versions will support end-to-end classification directly from raw photometric light curves.
+
+## Installation
+
+```bash
+git clone https://github.com/YOUR_USERNAME/sne-ibn-classifier.git
+cd sne-ibn-classifier
+pip install -e .

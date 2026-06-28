@@ -1,0 +1,2 @@
+[console_scripts]
+sne-ibn-classify = sne_ibn_classifier.cli:main

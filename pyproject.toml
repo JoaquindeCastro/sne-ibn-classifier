@@ -1,0 +1,31 @@
+[project]
+name = "sne-ibn-classifier"
+version = "0.1.0"
+description = "SNe Ibn photometric classifier package."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "pandas",
+    "scipy",
+    "scikit-learn",
+    "lightgbm",
+    "joblib",
+    "astropy",
+    "matplotlib",
+    "lmfit",
+    "george",
+    "alerce",
+    "extinction",
+    "tqdm"
+]
+
+[project.scripts]
+sne-ibn-classify = "sne_ibn_classifier.cli:main"
+
+[tool.setuptools.package-data]
+sne_ibn_classifier = ["models/*.pkl", "models/*.json", "models/*.npz"]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
