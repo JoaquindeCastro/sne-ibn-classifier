@@ -330,4 +330,4 @@ Future improvements:
 
 ## Citation
 
-If this package is used in research, please cite the associated Type Ibn supernova classifier work once the paper or release citation is available.
+(Cite ApJ paper here once done)
